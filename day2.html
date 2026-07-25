@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Table Example</title>
+
+    <style>
+
+        /* Table */
+        table{
+            width: 60%;
+            border-collapse: collapse;
+            margin: 30px auto;
+        }
+
+        /* Header and Data Cells */
+        th,td{
+            border: 2px solid black;
+            padding: 12px;
+            text-align: center;
+        }
+
+        /* Header */
+        th{
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        /* Alternate Rows */
+        tr:nth-child(even){
+            background-color: #f2f2f2;
+        }
+
+        /* Hover Effect */
+        tr:hover{
+            background-color: lightblue;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h2 style="text-align:center;">Student Details</h2>
+
+    <table>
+
+        <tr>
+            <th>Roll No</th>
+            <th>Name</th>
+            <th>Branch</th>
+        </tr>
+
+        <tr>
+            <td>101</td>
+            <td>Navya</td>
+            <td>CSE</td>
+        </tr>
+
+        <tr>
+            <td>102</td>
+            <td>Rahul</td>
+            <td>ECE</td>
+        </tr> 
+
+        <tr>
+            <td>103</td>
+            <td>Anitha</td>
+            <td>EEE</td>
+        </tr>
+
+    </table>
+     <table border="1" width="400" height="250">
+
+<tr>
+    <td rowspan="2" align="center">
+        <img src="temple.jpg" width="120" height="220" alt="Image A">
+    </td>
+
+    <td align="center">
+        <img src="flower.jpg" width="180" height="100" alt="Image B">
+    </td>
+</tr>
+
+<tr>
+    <td align="center">
+        <img src="nature.jpg" width="180" height="100" alt="Image C">
+    </td>
+</tr>
+
+</table>
+</html>

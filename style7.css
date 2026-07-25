@@ -1,0 +1,158 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+
+}
+.title{
+    background-color: black;
+    height:100px;
+    color:wheat;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+
+}
+.love-story-container,.wedding-container,.kevin-container,.gifts-container{
+    width:100%;
+    height: 100%;
+    background-color: white;
+}
+/*start of nav*/
+nav{
+    width:100%;
+    height: 90px;
+    background-color: rgb(163, 62, 102);
+    display: flex;
+
+}
+/*=>child of nav*/
+.nav-logo{
+    height:100%;
+    flex:0.5;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+.nav-link{
+    height:100%;
+    flex:1;
+    background-color:white;
+    justify-content: space-evenly;
+    display:flex;
+    align-items: center;
+}
+
+
+.nav-link a{
+    color: black;
+    text-decoration: none;
+    font-size: x-large;
+    font-weight: 500;
+}
+.nav-link a:hover{
+    color: aqua;
+    font-style: italic;
+    transition:1s ease-in-out;
+}
+/*start of hero*/
+.hero{
+     width:100%;
+    height: 60vh;
+    background-color: rgb(187, 9, 9);
+    display: flex;
+
+}
+/*=> child of hero*/
+.hero-info{
+    /*width:40%;*/
+    height: 100%;
+    width:40%;
+    background-color:white;
+    padding: left 60px;
+    justify-content: center;
+
+
+}
+.hero-img{
+    height: 100%;
+    width:60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: radius 5px;
+    background-color:white;
+
+
+}
+/*start of love-story*/
+.love-story{
+     width:100%;
+    height: 100vh;
+    background-color: rgb(80, 9, 203);
+   display: flex;
+   flex-direction: column;
+
+}
+/*=>child of love-story*/
+
+
+.love-story-container{
+
+}
+/*start of wedding*/
+.wedding{
+     width:100%;
+    height: 50vh;
+    background-color: rgb(13, 140, 203);
+    display: flex;
+    flex-direction: column;
+
+}
+/*=>child of wedding*/
+
+
+.wedding-container{
+
+}
+/*start of wedding*/
+.kevin{
+     width:100%;
+    height: 40vh;
+    background-color: rgb(177, 222, 15);
+    display: flex;
+    flex-direction: column;
+
+}
+/*=>child of kevin*/
+
+.kevin-container{
+
+}
+/*start of gifts*/
+.gifts{
+     width:100%;
+    height: 70vh;
+    background-color: rgb(104, 102, 97);
+    display: flex;
+    flex-direction: column;
+
+}
+/*=>child of gits*/
+
+.gifts-container{
+
+}
+/*start of footer*/
+footer{
+     width:100%;
+    height: 40vh;
+    background-color: rgb(11, 170, 101);
+
+
+}

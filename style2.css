@@ -1,0 +1,39 @@
+.box1{width: 100vh;
+     height: 40px; 
+     background-color: red;
+    }
+    .b1-logo{
+        width: 100px;
+        height: 100px;
+        background-color: rgb(27, 41, 199);
+    }
+    .b2-list{
+        width: 50px;
+        height: 40px;
+        background-color: rgb(129, 11, 76);
+    }
+    .b3-btn{
+        width: 50px;
+        height: 40px;
+        background-color: rgb(167, 109, 23);
+    }
+.box2{
+    width: 100vh; 
+    height: 100px; 
+    background-color: green;
+}
+.box3{
+    width: 100vh; 
+    height: 100px; 
+    background-color: aqua;
+}
+.box4{
+    width: 100vh; 
+    height: 100px; 
+    background-color: blue;
+}
+.box5{
+    width: 100vh; 
+    height: 100px; 
+    background-color: yellow;
+}

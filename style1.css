@@ -1,0 +1,13 @@
+body { font-family: sans-serif; background: #e0e0e0; padding: 20px; }
+.resume-container { 
+    display: grid; grid-template-columns: 300px 1fr; 
+    max-width: 900px; margin: auto; background: white; 
+}
+.sidebar { background: #e8ebf0; padding: 30px; }
+.content { padding: 30px; }
+.profile-img { width: 150px; border-radius: 50%; display: block; margin: 0 auto 20px; }
+h1 { margin: 0; color: #1a2a4a; }
+.job-title { font-size: 1.2em; color: #333; margin-top: 5px; }
+h3 { color: #1a2a4a; border-bottom: 1px solid #ccc; padding-bottom: 5px; }
+.project-box { background: #f0f4f8; padding: 15px; border: 1px solid #d1d9e6; border-radius: 5px; }
+hr { border: 0; border-top: 1px solid #ccc; margin: 20px 0; }

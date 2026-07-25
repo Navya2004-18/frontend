@@ -1,0 +1,14 @@
+*{
+    margin: 90px;;
+    border-radius: 0%;
+    background-color: aquamarine;
+}
+.form-container{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(226, 163, 38);
+    text-align: center;
+    border-radius:0%;
+    justify-content: center;
+
+}
